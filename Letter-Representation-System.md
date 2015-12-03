@@ -1,0 +1,19 @@
+Each letter/number is represented by a 5x5 matrix. For simplified message passing over Bluetooth, the matrices should be vectorized.
+
+![](https://github.com/CSCWLab2015/NXT/blob/master/files/images/final_grid.png)
+
+## A
+**Matrix**
+```
+00100
+01010
+10001
+11111
+10001
+```
+**Vector**
+```
+0010001010100011111110001
+```
+
+## B
