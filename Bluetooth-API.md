@@ -39,6 +39,7 @@ The inter-communication between NXT-based modules is done via Bluetooth. Each mo
 "data":"0010001010100011111110001"
 }
 ```
+The value of `"data"` should follow the [Letter Representation System](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System).
 ### Reply
 ```json
 {
