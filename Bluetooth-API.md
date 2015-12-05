@@ -1,3 +1,5 @@
+**=== TO BE CHANGED ===**
+
 The inter-communication between NXT-based modules is done via Bluetooth. Each module is able to receive and/or send messages. These messages are expected to be in JSON with specific representations. The JSON object should be serialized into string and passed to the destination module. In case of errors, the reply message will hold an error message in the `"error"` field.
 
 **The NXT-based modules are:**
