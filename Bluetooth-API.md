@@ -1,7 +1,6 @@
-**=== Work In Progress ===**
-
 The communication medium of all NXT-based machines in the prototype is Bluetooth. Each machine is able to receive and/or send messages in a specific format in Hexadecimal.
 
+## Message Format
 Each message sent to and received from a machine has a header and some payload.
 
 ### Header
@@ -23,10 +22,10 @@ Contains data or error codes. The length of payload should not exceed 48 hex dig
 
 Example: `0F B1 A2 A0 B0 1FFFFFF`
 
-
+## Specification
 **The NXT-based machines**
-* Plate Inventory
-* Brick Inventory
+* Plates
+* Bricks
 * Conveyor
 * Printer
 * Delivery
@@ -36,6 +35,7 @@ Example: `0F B1 A2 A0 B0 1FFFFFF`
 * Reply
 
 **Methods**
+
 Methods are machine specific.
 * Plates
  * Status
