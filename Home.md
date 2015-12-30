@@ -1,4 +1,4 @@
-Welcome to the NXT wiki!
+**Welcome to the NXT wiki!**
 
 Iteration Reports: 
 * [Industry 4.0 Evolution Report](https://github.com/CSCWLab2015/nxt/wiki/Industry-4.0-Evolution-Report)
