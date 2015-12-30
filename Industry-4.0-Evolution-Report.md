@@ -1,0 +1,131 @@
+**Old design**
+
+Components not having autonomous communication with each other. All components are programmed predefined tasks and executed. The produced component didnt had any idea which stage it’s in the production and what's happening. If there is something wrong it’s hard to detect at the real time scenario and help AR simulate the production.
+
+**New design**
+
+Utilizing Industry 4.0 Architecture, Each major component is made to be self-aware of its task, which it is doing and the current state it is in .By implementing barcode facility in main components, sensors read the barcode and update the current state in database and inform the other component what needs to be done 
+
+For example : while in printing stage of production , The printing plate having barcode tells the printer head that it has arrived in place and you can start printing. The printer updates its status to printing by communicating with server. The barcode in printing plate will inform printer head what letter needs to be printed on. After successful printing operation the printhead updates its status as printing finished and the plate updates it status that letter is printed and it's ready to move to storage area to the conveyer system . Here conveyer system also has barcode to update its status.
+
+### Main Components
+
+**Printer Head**
+
+The printer head is responsible for getting bricks from the brick warehouse and put it in the correct place on the plate. It moves in 2D to get the brick from the bricks warehouse and to reach the correct location on the top of the plate. Then the print head moved  up and down to fix the brick on the top of the plate. This is the main functionality. In addition to this there should be error recognition, for example the printer head should notice if the prick is not fixed on the plate, or if it did not successfully pick up a brick from the bricks  warehouse. The printer head should also communicate with other components of the production line to know what actions should be executed. 
+
+**Conveying belt**
+
+This belt connects the whole production line. It carries one the plate from the plates warehouse and then moves the plate to the printer head. Then after the printing is done, the conveying belt moves the plates out of the production line. 
+
+**Plates warehouse**
+
+The plates warehouse contain the plates that will be used to they the letter on. The plates are of size 6*8. Each plate has a unique barcode. This barcode is used to uniquely detect and direct the plate throughout the whole production cycle. The plates warehouse should maintain the count of available plates in it. The count should be updated when new plates are added to the warehouse. Each time plates are being added the count should be updated using a button attached to the bricks warehouse. The plates are added manually to the warehouse. The plates are moved from the warehouse to the production line using an arm. 
+
+**Bricks warehouse**
+
+The warehouse has all the bricks that will be used for typing the letter. The bricks are of 1*1 size and all have the same color. The bricks warehouse should maintain the count of available bricks in it. The count should be updated when new bricks are added to the warehouse. Each time bricks are being added the count should be updated using a button attached to the bricks warehouse. This count will help to decide whether there are enough bricks to type a letter or not. The bricks are added manually to the warehouse. The printhead should pick up the bricks one by one based on the printing needs.
+
+### Our initial Model
+	
+Image 1: General Model 
+Naming convention to follow the Image 1 below 
+NXT 
+N1 -> Conveyer NXT
+N2 -> Crane NXT
+N3 -> Printer NXT
+
+Color Sensors
+S1 -> Conveyer Sensor
+S2 -> Printer Sensor
+S3 -> WareHouse Sensor
+
+Database
+DB1 -> Plates State
+DB2 -> Warehouse State
+DB3 -> Printer State
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/system_design_1.jpg)
+
+In the above image , We can see that first in SWH (Supply warehouse) all the plates are stacked and in DB2 the state of Supply warehouse is maintained . when production starts the assembly containing NXT N1, N2 picks up the plate and put on the conveyer , The conveyer NXT N1 and N2 can move to do this. The plate has color barcode which is sensed by color sensor S1 which sends the updated state of plate to DB1 that plate is on conveyer assembly.
+
+In the next stage the plate updates the sensor it's ready to move to printing area , S1 sensor updates DB1 ,The plate arrives at printing area then the sensor at S1 gets the update that plate is ready for printing by reading barcode. NXT N3 starts printing by contacting server and updating its status . This is stored in DB3 .  Each time the printer picks up from BWH ( Bricks warehouse) the status is updated in DB3 of number of available bricks and state of printer head.
+
+In the third stage , The plate updates its status to alphabet printed which will be sensed by S2 and ready to move the plate to Storage warehouse . In DB4 all the storage warehouse state is updated and plate DB1 is updated as ready for shipping .
+
+### First iteration: 20 Nov. 2015
+
+Initial Prototype with lego parts is in Image 2
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_1.1.png)
+
+The prototype assembly has two motors to move it on the horizontal way and to move vertically to pick up the lego bricks . Image 2 close view with NXT connected to two motors for operation 
+
+Image 2:
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_1.2.png)
+
+### Second iteration: 27th of Nov. 2015
+
+We got to know we have to check for all the faults that may occur during production .
+
+One such fault may be when the number of bricks available from supply line gets over or stuck in between .
+
+Solution : We decided that we will sense the presence of the bricks in the assembly line , This requires us to use color sensor to detect bricks . But we also thought it would be good to count the bricks before it starts at assembly line .
+For this we were thinking of some mechanism to detect n count number of bricks when they are loaded to supply line.
+
+We have made a prototype for this which detects the bricks entering with pressure sensor.
+Below is the prototype.
+
+Printer SW:
+the programming was done as a command by command to move the motor up or down to pick a brick. 
+
+Printer HW:
+The printer was enhanced to move in 2D, however it is not accurate to move for short distances due to using wheels for movement. Moreover the printer arm that picks up the brick and prints it to the plate, was not accurate as well. we had to to multiple tries to pick up one brick. 
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/brick_counter_1.1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/brick_counter_1.2.jpg)
+
+During the previous lab we also added wheels to the first prototype and improved with more flexibility for movement.
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_2.1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_2.2.jpg)
+
+### Third iteration: 4th of Dec, 2015 
+
+**Note: The new lego parts were still not available so we decided to improve prototype.**
+
+Printer and brick storage team:
+
+Printer HW:
+
+We made progress in our HW prototype in printer to pick up lego brick and place it on the printing plate. In the third iterations, we changed the wheels that were used in the second iteration to move the printer with gears and rack gears. This gave us stability and more accuracy in the movement of the printer. But we faced the below challenge. 
+
+The challenge is: the stability of the printhead while placing the brick on the printing plate. 
+
+1st solution : we managed to place brick by putting and holding the printhead manually , but this should be solved with new parts. We manually held printhead while it was applying pressure to place brick , since without holding the printhead would fall back.
+
+2nd solution: we made the printhead heavier by adding big bricks with printhead assembly. But this didn't solve out the problem, the printerhead was still not stable. 
+
+3rd Solution; we added parts to the printerhead, so that it would be attached form up and down to the rack gears. This increased the stability of the printerhead while moving on the rack gears. image ‘3rd solution
+
+Image 3rd solution:
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_3.1.jpg)
+					
+Printer SW:
+
+
+In coding part we were able to measure accurately the distance between grabbing and placing the brick on the printing plate and able to work to place couple of bricks for demo .
+The below pictures show how the bricks are placed by printhead with successful test run.
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_3.2.jpg)
+
+**Conveyer and Storage team**
+
+we made a prototype for the conveyor assembly which carries the printing plate from printing assembly and delivers it to storage warehouse for customer delivery.
+The prototype has a mechanism to stack the finished plate on the storage with a forklift assembly.
+below picture shows the prototype with the forklift type assembly
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/conveyor_1.1.jpg)
+Forklift assembly to drop printed plates to storage is below.
+![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/conveyor_1.2.jpg)
