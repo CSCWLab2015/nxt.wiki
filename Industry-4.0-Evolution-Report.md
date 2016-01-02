@@ -45,7 +45,7 @@ DB1 -> Plates State
 DB2 -> Warehouse State
 DB3 -> Printer State
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/system_design_1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/system_design_1.jpg)
 
 In the above image , We can see that first in SWH (Supply warehouse) all the plates are stacked and in DB2 the state of Supply warehouse is maintained . when production starts the assembly containing NXT N1, N2 picks up the plate and put on the conveyer , The conveyer NXT N1 and N2 can move to do this. The plate has color barcode which is sensed by color sensor S1 which sends the updated state of plate to DB1 that plate is on conveyer assembly.
 
@@ -57,13 +57,13 @@ In the third stage , The plate updates its status to alphabet printed which will
 
 Initial Prototype with lego parts is in Image 2
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_1.1.png)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_1.1.png)
 
 The prototype assembly has two motors to move it on the horizontal way and to move vertically to pick up the lego bricks . Image 2 close view with NXT connected to two motors for operation 
 
 Image 2:
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_1.2.png)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_1.2.png)
 
 ### Second iteration: 27th of Nov. 2015
 
@@ -83,13 +83,13 @@ the programming was done as a command by command to move the motor up or down to
 Printer HW:
 The printer was enhanced to move in 2D, however it is not accurate to move for short distances due to using wheels for movement. Moreover the printer arm that picks up the brick and prints it to the plate, was not accurate as well. we had to to multiple tries to pick up one brick. 
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/brick_counter_1.1.jpg)
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/brick_counter_1.2.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_counter_1.1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_counter_1.2.jpg)
 
 During the previous lab we also added wheels to the first prototype and improved with more flexibility for movement.
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_2.1.jpg)
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_2.2.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_2.1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_2.2.jpg)
 
 ### Third iteration: 4th of Dec, 2015 
 
@@ -111,14 +111,14 @@ The challenge is: the stability of the printhead while placing the brick on the 
 
 Image 3rd solution:
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_3.1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_3.1.jpg)
 					
 Printer SW:
 
 
 In coding part we were able to measure accurately the distance between grabbing and placing the brick on the printing plate and able to work to place couple of bricks for demo .
 The below pictures show how the bricks are placed by printhead with successful test run.
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/printer_3.2.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_3.2.jpg)
 
 **Conveyer and Storage team**
 
@@ -126,6 +126,6 @@ we made a prototype for the conveyor assembly which carries the printing plate f
 The prototype has a mechanism to stack the finished plate on the storage with a forklift assembly.
 below picture shows the prototype with the forklift type assembly
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/conveyor_1.1.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/conveyor_1.1.jpg)
 Forklift assembly to drop printed plates to storage is below.
-![](https://github.com/CSCWLab2015/nxt/blob/master/files/images/conveyor_1.2.jpg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/conveyor_1.2.jpg)
