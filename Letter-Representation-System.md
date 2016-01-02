@@ -1,6 +1,6 @@
 Each letter/number is represented in binary by a 5x5 matrix. For simplified message passing over Bluetooth, the matrices are vectorized.
 
-![](https://github.com/CSCWLab2015/NXT/blob/master/files/images/final_grid.png)
+![](https://github.com/CSCWLab2015/NXT/blob/master/wiki/images/final_grid.png)
 
 ## A
 **Matrix**
