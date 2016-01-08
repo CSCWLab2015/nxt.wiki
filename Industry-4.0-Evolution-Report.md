@@ -172,6 +172,13 @@ Support structure for warehouse
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_supply_1.2.jpeg)
 
+Plate supply warehouse iteration:
+
+we have done a initial prototype for plate warehouse assembly consisting of NXT with motors to fetch plates out of plate ware house. we need to make improvements on this . Below image shows the first iteration.
+
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/plate_bridge_1.1.jpeg)
+
 
 
 
