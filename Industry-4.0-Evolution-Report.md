@@ -154,7 +154,7 @@ Conveyor HW:
 
 The Conveyor assembly also needs to be accurately calibrated to its starting point , Here we install a pressure sensor to the assembly and check when it touches the end point while travelling back and forth along when it gets plate from plate ware house. The below image shows the conveyor sensor.
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.1.jpeg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/conveyor_4.1.jpeg)
 
 Printer assembly bridge:
 
