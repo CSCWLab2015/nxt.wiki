@@ -1,22 +1,22 @@
-The communication medium of all NXT-based machines in the prototype is Bluetooth. Each machine is able to receive and/or send messages in a specific format in Hexadecimal.
+The communication medium of all NXT-based machines in the prototype is Bluetooth. Each machine is able to send and/or receive messages in a specific format in Hexadecimal.
 
 ## Message Format
-Each message sent to and received from a machine has a header and some payload.
+Each message sent to and received from a machine is consist of a header and some payload.
 
 ### Header
-Contains meta information about the payload. Each entity in the header must be exactly 2 Hexadecimal digits. Leading zero must not be omitted (e.g. `0A` is valid, `A` is invalid). Finally, the length of massage must not exceed 58 bytes (116 Digits). 
+Contains meta-information about the message and the payload. Each entity in the header must be exactly 2 Hexadecimal digits. Leading zero must not be omitted (e.g. `0A` is valid, `A` is invalid). Finally, the length of a header should not exceed 10 hex digits.
 Below are the entities required (in-order) in the header:
-* `<messageLength>`: Total length of the message. Incl. header and payload.
+* `<messageLength>`: Total length of the message. Including header and payload, the total length of a message should not exceed 58 bytes (116 Digits).
 * `<senderID>`: ID of the sender
 * `<receiverID>`: ID of the designated receiver
 * `<messageType>`: Type of message (request/reply)
-* `<method>`: Operation related to this message
+* `<method>`: Operation related to this message (print/status)
 
 ### Payload
 Contains data or error codes. The length of payload should not exceed 48 hex digits.
 * `<data>`
 
-**A complete message will have the following format:**
+**A complete message is supposed to have the following format:**
 
 `<messageLength> <senderID> <receiverID> <messageType> <method> <data>`
 
