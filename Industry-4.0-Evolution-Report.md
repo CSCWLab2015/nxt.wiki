@@ -132,16 +132,19 @@ Forklift assembly to drop printed plates to storage is below.
 ### Fourth iteration: 8th of Jan, 2016
 
 Challenge : To calibrate the motor to know starting point in both printer and conveyor.
-            To make printer assembly including the bridge carrying the printer stronger .
+            To make printer assembly including the bridge carrying the printer stronger.
+            Brick supply warehouse building initial prototype.
+            Plate supply warehouse building initial prototype.
+
 
 Printer HW:
 Here we have added pressure sensor at the starting point where motor starts its journey to pick up the brick from brick warehouse . This sensor is connected to the NXT and it counts how many steps it has covered and what position the printer is currently.The below image shows the sensor at start.
 
-https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.2.jpeg
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.2.jpeg)
 
 Next in printer assembly , The handle which picks the brick has to be calibrated to start from initial point every time. So we have installed a pressure sensor there to let the handle know it reached the starting point and can go back down to pick brick or place brick . The below image shows the sensor at the start position.
 
-https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.1.jpeg
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.1.jpeg)
 
 Printer SW:
 
@@ -151,13 +154,27 @@ Conveyor HW:
 
 The Conveyor assembly also needs to be accurately calibrated to its starting point , Here we install a pressure sensor to the assembly and check when it touches the end point while travelling back and forth along when it gets plate from plate ware house. The below image shows the conveyor sensor.
 
-https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.1.jpeg
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.1.jpeg)
 
-Printer assembly:
+Printer assembly bridge:
 
 Here we had noticed that stability of the printer assembly bridge needed to be stronger when the calibrated accuracy should work properly , So we made the structure much stable . The below image shows the improved version.
 
-https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.3.jpeg
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.3.jpeg)
+
+Brick Supply warehouse:
+
+We have done initial iteration of brick warehouse. simple gravity based model which has smooth surface to load the bricks from top and go down by a curved surface to the landing area . below images show the initial prototype for the design .
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_supply_1.1.jpeg)
+
+Support structure for warehouse
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_supply_1.2.jpeg)
+
+
+
+
 
 
  
