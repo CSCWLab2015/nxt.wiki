@@ -49,7 +49,8 @@ Methods are specific in different machines.
   * `Move`:  Take-over function for printer. `Payload`: Distance
 * Printer
   * `Status (B1)`: Status of the printer
-  * `Print (B0)`: Print on a plate. `Payload`: Item#, Letter in the specific [representation system](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System).
+  * `Print (B0)`: Print on a plate. 
+  * (`Payload`: Item numbers, Letter in the specific [representation system](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System).)
   * `Progress`: Progress of the printing
 * Delivery
   * `Status (B1)`: Inventory information
