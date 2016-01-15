@@ -55,4 +55,8 @@ Methods are specific in different machines.
 * Delivery
   * `Status (B1)`: Inventory information
 
+![](https://cloud.githubusercontent.com/assets/12039450/12354090/db95c862-bb93-11e5-968a-ab05c6aa6b18.png)
 
+![](https://cloud.githubusercontent.com/assets/12039450/12354096/edfc5890-bb93-11e5-8af6-9ccf03f24367.png)
+
+![](https://cloud.githubusercontent.com/assets/12039450/12354098/f1326054-bb93-11e5-8f51-b823f5c9f447.png)
