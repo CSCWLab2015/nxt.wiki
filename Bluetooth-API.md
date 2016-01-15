@@ -54,3 +54,5 @@ Methods are specific in different machines.
   * `Progress`: Progress of the printing
 * Delivery
   * `Status (B1)`: Inventory information
+
+
