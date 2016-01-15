@@ -69,13 +69,13 @@ Image 2:
 
 We got to know we have to check for all the faults that may occur during production .
 
-One such fault may be when the number of bricks available from supply line gets over or stuck in between .
+One fault may be when the number of bricks available from supply line gets over or stuck in between .
 
 Solution : We decided that we will sense the presence of the bricks in the assembly line , This requires us to use color sensor to detect bricks . But we also thought it would be good to count the bricks before it starts at assembly line .
 For this we were thinking of some mechanism to detect n count number of bricks when they are loaded to supply line.
 
-We have made a prototype for this which detects the bricks entering with pressure sensor.
-Below is the prototype.
+Below is the prototype we made to detects the bricks entering with pressure sensor.
+
 
 Printer SW:
 the programming was done as a command by command to move the motor up or down to pick a brick. 
@@ -86,22 +86,18 @@ The printer was enhanced to move in 2D, however it is not accurate to move for s
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_counter_1.1.jpg)
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_counter_1.2.jpg)
 
-During the previous lab we also added wheels to the first prototype and improved with more flexibility for movement.
+We also added wheels to the first prototype and improved with more flexibility for movement.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_2.1.jpg)
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_2.2.jpg)
 
 ### Third iteration: 4th of Dec, 2015 
 
-**Note: The new lego parts were still not available so we decided to improve prototype.**
-
-Printer and brick storage team:
-
 Printer HW:
 
-We made progress in our HW prototype in printer to pick up lego brick and place it on the printing plate. In the third iterations, we changed the wheels that were used in the second iteration to move the printer with gears and rack gears. This gave us stability and more accuracy in the movement of the printer. But we faced the below challenge. 
+We made progress in our HW prototype in printer to pick up lego brick and place it on the printing plate. In the third iterations, we changed the wheels that were used in the second iteration to move the printer with gears and rack gears. This gave us stability and more accuracy in the movement of the printer. But we faced the below challenge:
 
-The challenge is: the stability of the printhead while placing the brick on the printing plate. 
+The stability of the printhead while placing the brick on the printing plate. 
 
 1st solution : we managed to place brick by putting and holding the printhead manually , but this should be solved with new parts. We manually held printhead while it was applying pressure to place brick , since without holding the printhead would fall back.
 
@@ -131,18 +127,18 @@ Forklift assembly to drop printed plates to storage is below.
 
 ### Fourth iteration: 8th of Jan, 2016
 
-Challenge : To calibrate the motor to know starting point in both printer and conveyor.
+Tasks : To calibrate the motor to know starting point in both printer and conveyor.
             To make printer assembly including the bridge carrying the printer stronger.
             Brick supply warehouse building initial prototype.
             Plate supply warehouse building initial prototype.
 
 
 Printer HW:
-Here we have added pressure sensor at the starting point where motor starts its journey to pick up the brick from brick warehouse . This sensor is connected to the NXT and it counts how many steps it has covered and what position the printer is currently.The below image shows the sensor at start.
+Here we have added pressure sensor at the starting point where motor starts its journey to pick up the brick from brick warehouse. This sensor is connected to the NXT and it counts how many steps it has covered and what position the printer is currently.The below image shows the sensor at start.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.2.jpeg)
 
-Next in printer assembly , The handle which picks the brick has to be calibrated to start from initial point every time. So we have installed a pressure sensor there to let the handle know it reached the starting point and can go back down to pick brick or place brick . The below image shows the sensor at the start position.
+Next in printer assembly. The handle which picks the brick has to be calibrated to start from initial point every time. So we have installed a pressure sensor there to let the handle know it reaches the starting point and can go back down to pick brick or place brick . The below image shows the sensor at the start position.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.1.jpeg)
 
@@ -152,19 +148,19 @@ In coding part we were able to measure accurately the distance between grabbing 
 
 Conveyor HW:
 
-The Conveyor assembly also needs to be accurately calibrated to its starting point , Here we install a pressure sensor to the assembly and check when it touches the end point while travelling back and forth along when it gets plate from plate ware house. The below image shows the conveyor sensor.
+The Conveyor assembly also needs to be accurately calibrated to its starting point. Here we install a pressure sensor to the assembly and check when it touches the end point while travelling back and forth and when it gets plate from plate ware house. The below image shows the conveyor sensor.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/conveyor_4.1.jpeg)
 
 Printer assembly bridge:
 
-Here we had noticed that stability of the printer assembly bridge needed to be stronger when the calibrated accuracy should work properly , So we made the structure much stable . The below image shows the improved version.
+Here we had noticed that stability of the printer assembly bridge needed to be stronger when the calibrated accuracy should work properly , So we made the structure more stable . The below image shows the improved version.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/printer_4.3.jpeg)
 
 Brick Supply warehouse:
 
-We have done initial iteration of brick warehouse. simple gravity based model which has smooth surface to load the bricks from top and go down by a curved surface to the landing area . below images show the initial prototype for the design .
+We have done the initial prototype of brick warehouse. Simple gravity based model which has smooth surface to load the bricks from top and go down by a curved surface to the landing area. Below images show the initial prototype for the design .
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brick_supply_1.1.jpeg)
 
@@ -174,7 +170,7 @@ Support structure for warehouse
 
 Plate supply warehouse iteration:
 
-we have done a initial prototype for plate warehouse assembly consisting of NXT with motors to fetch plates out of plate ware house. we need to make improvements on this . Below image shows the first iteration.
+we have done a initial prototype for plate warehouse assembly consisting of NXT with motors to fetch plates out of plate ware house. Still we need to make improvements on this . Below image shows the first iteration.
 
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/plate_bridge_1.1.jpeg)
