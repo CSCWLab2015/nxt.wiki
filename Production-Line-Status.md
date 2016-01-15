@@ -12,7 +12,7 @@ Printing progress: Will send the printing progress as percentages.
 
 Status: Will send notifications about the status of the production timeline. 
 
-"Plate loaded on conveyor" 
+"Plate loaded on conveyor" ´A5´
 "Printing Start"
 "Printing Done"
 "Plate read for collection"
