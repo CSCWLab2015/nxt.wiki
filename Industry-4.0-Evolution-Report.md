@@ -1,3 +1,5 @@
+### Design
+
 **Old design**
 
 The problem mainly is that components have no autonomous communication with each other. All components are programmed predefined tasks and executed. The produced component didnt had any idea which stage it’s in the production and what's happening. If there is something wrong it’s hard to detect at the real time scenario and help AR simulate the production.
