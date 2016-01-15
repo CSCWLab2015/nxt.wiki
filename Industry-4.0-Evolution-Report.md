@@ -1,18 +1,18 @@
 **Old design**
 
-Components not having autonomous communication with each other. All components are programmed predefined tasks and executed. The produced component didnt had any idea which stage it’s in the production and what's happening. If there is something wrong it’s hard to detect at the real time scenario and help AR simulate the production.
+The problem mainly is that components have no autonomous communication with each other. All components are programmed predefined tasks and executed. The produced component didnt had any idea which stage it’s in the production and what's happening. If there is something wrong it’s hard to detect at the real time scenario and help AR simulate the production.
 
 **New design**
 
-Utilizing Industry 4.0 Architecture, Each major component is made to be self-aware of its task, which it is doing and the current state it is in .By implementing barcode facility in main components, sensors read the barcode and update the current state in database and inform the other component what needs to be done 
+The mainly improvement is utilizing Industry 4.0 Architecture, Each major component is made to be self-aware of its task, what it is doing and the current state it is in .By implementing barcode facility in main components, sensors read the barcode and update the current state in database and inform the other component what needs to be done 
 
-For example : while in printing stage of production , The printing plate having barcode tells the printer head that it has arrived in place and you can start printing. The printer updates its status to printing by communicating with server. The barcode in printing plate will inform printer head what letter needs to be printed on. After successful printing operation the printhead updates its status as printing finished and the plate updates it status that letter is printed and it's ready to move to storage area to the conveyer system . Here conveyer system also has barcode to update its status.
+For example : In printing stage of production , the printing plate has barcode telling the printer head that it has arrived in place and you can start printing. The printer updates its status to print by communicating with server. The barcode in printing plate will inform printer head what letter needs to be printed on. After successful printing operation the printhead and plate updates its status that letter is printed and it's ready to move to storage area to the conveyer system. Here conveyer system also has barcode to update its status.
 
 ### Main Components
 
 **Printer Head**
 
-The printer head is responsible for getting bricks from the brick warehouse and put it in the correct place on the plate. It moves in 2D to get the brick from the bricks warehouse and to reach the correct location on the top of the plate. Then the print head moved  up and down to fix the brick on the top of the plate. This is the main functionality. In addition to this there should be error recognition, for example the printer head should notice if the prick is not fixed on the plate, or if it did not successfully pick up a brick from the bricks  warehouse. The printer head should also communicate with other components of the production line to know what actions should be executed. 
+The printer head is responsible for getting bricks from the brick warehouse and put it in the correct place on the plate. It moves in 2D to get the brick from the bricks warehouse and to reach the correct location on the top of the plate. Then the print head moved up and down to fix the brick on the top of the plate. This is the main functionality. In addition to this there should be error recognition, for example the printer head should notice if the prick is not fixed on the plate, or if it did not successfully pick up a brick from the bricks  warehouse. The printer head should also communicate with other components of the production line to know what actions should be executed. 
 
 **Conveying belt**
 
@@ -20,7 +20,7 @@ This belt connects the whole production line. It carries one the plate from the 
 
 **Plates warehouse**
 
-The plates warehouse contain the plates that will be used to they the letter on. The plates are of size 6*8. Each plate has a unique barcode. This barcode is used to uniquely detect and direct the plate throughout the whole production cycle. The plates warehouse should maintain the count of available plates in it. The count should be updated when new plates are added to the warehouse. Each time plates are being added the count should be updated using a button attached to the bricks warehouse. The plates are added manually to the warehouse. The plates are moved from the warehouse to the production line using an arm. 
+The plates warehouse contain the plates that will be used to they the letter on. The plates are of size 6*8. Each plate has a unique barcode. This barcode is used to uniquely detect and direct the plate throughout the whole production cycle. The plates warehouse should maintain the count of available plates in it. The count should be updated when new plates are added to the warehouse. Each time plates are being added, the count should be updated using a button attached to the bricks warehouse. The plates are added manually to the warehouse. The plates are moved from the warehouse to the production line using an arm. 
 
 **Bricks warehouse**
 
