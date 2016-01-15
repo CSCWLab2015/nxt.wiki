@@ -28,7 +28,7 @@ The plates warehouse contain the plates that will be used to they the letter on.
 
 The warehouse has all the bricks that will be used for typing the letter. The bricks are of 1*1 size and all have the same color. The bricks warehouse should maintain the count of available bricks in it. The count should be updated when new bricks are added to the warehouse. Each time bricks are being added the count should be updated using a button attached to the bricks warehouse. This count will help to decide whether there are enough bricks to type a letter or not. The bricks are added manually to the warehouse. The printhead should pick up the bricks one by one based on the printing needs.
 
-### Our initial Model
+### Initial Model
 	
 Image 1: General Model 
 Naming convention to follow the Image 1 below 
