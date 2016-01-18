@@ -40,3 +40,4 @@ body:
     "error": ""
 }
 ```
+Status and error codes used in `"method"` are listed (here) [https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes]. Key `"payload"` may be used to provide additional information about the status/error.
