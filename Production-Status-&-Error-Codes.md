@@ -1,6 +1,6 @@
 This document shows all notification messages that will be sent during production, for example: error messages, printing progress and printing status. 
 
-## Status Codes `800`
+## `8xx` Status Codes
 *Notifications about the status of the plate throughout the production lifecycle.*
 * `801`: Job Submitted
 * `802`: Job Started
@@ -13,7 +13,7 @@ This document shows all notification messages that will be sent during productio
 
 *Accompanies by payload data.
 
-## Error Codes `900`
+## `9xx` Error Codes 
 *Errors occurred throughout the production lifecycle.*
 * `901`: Bluetooth communication error
 * `902`: Job could not be started
