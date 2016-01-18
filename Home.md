@@ -5,5 +5,6 @@ Iteration Reports:
 
 Formal Documentations:
 * [Bluetooth API](https://github.com/CSCWLab2015/NXT/wiki/Bluetooth-API)
+* [Status & Error Codes](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes)
 * [Letter Representation System](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System)
 * [Printing Head](https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
