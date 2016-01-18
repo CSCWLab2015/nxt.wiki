@@ -15,6 +15,7 @@ This document shows all notification messages that will be sent during productio
 
 ## Error Codes
 *Errors occurred throughout the production lifecycle.*
+* `900`: Bluetooth communication error
 * `901`: Job could not be started
 * `910`: Brick is not available in the ware house to be used in printing
 * `911`: Brick is not picked up by the printer head from the bricks warehouse
