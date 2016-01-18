@@ -5,7 +5,7 @@ Iteration Reports:
 
 Formal Documentations:
 * [RESTful HTTP API] (https://github.com/CSCWLab2015/nxt/wiki/RESTful-HTTP-API)
-* [Status & Error Codes](https://github.com/CSCWLab2015/nxt/wiki/Production-Status-&-Error-Codes)
+* [Status & Error Codes](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes)
 * [Bluetooth API](https://github.com/CSCWLab2015/NXT/wiki/Bluetooth-API)
 * [Letter Representation System](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System)
 * [Printing Head](https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
