@@ -19,5 +19,5 @@ This document shows all notification messages that will be sent during productio
 * `902`: Job could not be started
 * `910`: Brick is not available in the ware house to be used in printing
 * `911`: Brick is not picked up by the printer head from the bricks warehouse
-* `912`: Brick is not unloaded from the printer head.
-* `913`: Brick is not in the correct location on the plate.
+* `912`: Brick is not plugged to the plate (still in the head).
+* `913`: Brick is not plugged to the correct position on the plate.
