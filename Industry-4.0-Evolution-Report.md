@@ -180,27 +180,27 @@ we have done a initial prototype for plate warehouse assembly consisting of NXT 
 
 ### Fifth iteration: 15th of Jan, 2016
 
-Tasks : To improve stability of brick warehouse and extend its functionality to be able to print more plate.
-        To improve stability of conveyor 
-        To improve plate ware house.
+Tasks : To improve stability of brick warehouse and extend its functionality to print more plates.
+        To improve stability of conveyor. 
+        To improve plate-ware house design.
 
 Brick Supply warehouse:
 
-We have improved the initial brick supply which uses gravity to get bricks down. we need the bricks to be supplied so that we can print more plate at a time. currently we improved it to hold more bricks and also we are working on refilling systems as soon as the bricks are getting emptied we can fill them up .
+We have improved the initial brick supply which uses gravity to get bricks down. we need to print more plates at one time. currently we improve it to hold more bricks and work on refilling systems,so as soon as the bricks getting emptied we can fill them up .
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/brickwareHouse_2.1.jpeg)
 
 Conveyor HW:
 
-Conveyor had instability and accuracy was getting affected . we stabilized by altering the design of this model and also we discussed new technique t load plate on to the conveyor system . which will be explained in next plate supply section . below image shows the new structure for conveyor.
+Conveyor had instability and so the accuracy was getting affected. we stabilized it by altering the design of this model and also discussed new technique t load plate on to the conveyor system. which will be explained in next plate supply section. below image shows the new structure for conveyor.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/conveyor_5.1.jpeg)
 
 
 Plate supply warehouse iteration 2:
 
-We discussed on supplying plates in new method . earlier we were thinking of picking up the plate from warehouse and placing on top of conveyor . But this was not working out properly as expected since while picking up the plate we were having difficulty when we have the bar code attached to plates for virtual reality reading .
-So we came up with new design where plates are slide from warehouse which will be on top of the conveyor when conveyor is positioned . While conveyor comes to place the plate drops from the warehouse and fits. which eliminates the trouble we were having.
+We discussed on supplying plates in new method. earlier we were thinking of picking up the plate from warehouse and placing on top of conveyor, but this not worked out properly as expected since while picking up the plate we had difficulty when attach bar code to plates for virtual reality reading .
+So we came up with new design where plates are slide from warehouse which will be on top of the conveyor when conveyor is positioned. While conveyor comes to place the plate drops from the warehouse and fits, which eliminates the trouble we had.
 
 Below two images shows the new design for warehouse .
 
