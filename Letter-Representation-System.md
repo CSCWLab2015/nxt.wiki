@@ -491,3 +491,17 @@ Each letter/number is represented in binary by a 5x5 matrix. For simplified mess
 ```
 0111010001011110000111110
 ```
+
+## 0
+**Matrix**
+```
+01110
+11001
+10101
+10011
+01110
+```
+**Vector**
+```
+0111011001101011001101110
+```
