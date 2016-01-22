@@ -42,10 +42,10 @@ Iterates on the input array. When it finds 1 is calls the method SetBrick (i,j)
 When there are no more once in the array, then the letter is printed.
 Progress indicator: After each brick is printed, the progress indicator should be updated.
 
-Void SetBrick (i,j) error 4
+* Void SetBrick (i,j) error 4
 Moto1 (distance, power)
 Moto2 (distance, power)
-		Moto3 (distance, power) error 1, 2, 3.
+Moto3 (distance, power) error 1, 2, 3.
 
 Challenge: set the moving distance to nipples count. 
 Marked in Green are the indicators that should be utilized by the AR team. 
