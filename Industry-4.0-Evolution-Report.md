@@ -206,9 +206,7 @@ Below two images shows the new design for warehouse .
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/PlateSupply_1.1.jpeg)
 
-Closeup look into the warehouse
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/PlateSupply_1.2.jpeg)
 
 
 
