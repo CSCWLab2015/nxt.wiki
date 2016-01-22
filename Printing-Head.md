@@ -25,13 +25,7 @@
 * Brick is located on the plate. Should be checked after Moto3 movement. 
 * Brick is in the write location. Should be checked at the end of SetBrick(i,j)
 
-Errors occurred throughout the production lifecycle.
-901: Bluetooth communication error
-902: Job could not be started
-910: Brick is not available in the ware house to be used in printing
-911: Brick is not picked up by the printer head from the bricks warehouse
-912: Brick is not plugged to the plate (still in the head).
-913: Brick is not plugged to the correct position on the plate.
+[Errors code](https://github.com/CSCWLab2015/nxt.wiki.git) occurred throughout the production lifecycle.
 
 ## Input array
 1= brick, 0= no brick
