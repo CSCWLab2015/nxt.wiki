@@ -24,6 +24,7 @@ body:
     "error": "error message"
 }
 ```
+![](https://cloud.githubusercontent.com/assets/12039450/12516357/58b059c2-c12d-11e5-8233-8ad077559ccb.png)
 
 ### Status Request
 *Request*  
