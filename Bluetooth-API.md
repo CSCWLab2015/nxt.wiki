@@ -1,61 +1,32 @@
-The communication medium of all NXT-based machines in the prototype is Bluetooth. Each machine is able to send and/or receive messages in a specific format in Hexadecimal.
+The communication medium of all NXT-based machines in the prototype is Bluetooth. Each device is able to send/receive messages to/from other NXTs or any other Bluetooth enabled devices as long as they support the [Serial Port Profile](https://developer.bluetooth.org/TechnologyOverview/Pages/SPP.aspx) protocol.
 
-## Message Format
-Each message sent to and received from a machine is consist of a header and some payload.
+RobotC provides a number of [methods](http://help.robotc.net/WebHelpArduino/scr/NXT_Functions_New/NXT_Functions_Bluetooth.htm) to assist Bluetooth communication. The SDK provides methods for passing raw Hex messages and methods for parametrized messages. Raw messages can be as large as 58 bytes. In this work we use the simpler parametrized messages, packing 6 bytes in each message. Read more about RobotC's Bluetooth API [here](http://help.robotc.net/WebHelpArduino/index.htm#page=NXT_Functions_New/Setting_up_Bluetooth_for_NXT.htm).
 
-### Header
-Contains meta-information about the message and the payload. Each entity in the header must be exactly 2 Hexadecimal digits. Leading zero must not be omitted (e.g. `0A` is valid, `A` is invalid). Finally, the length of a header should be exactly 10 hex digits.
-Below are the entities required (in-order) in the header:
-* `<messageLength>`: Total length of the message. Including header and payload, the total length of a message should not exceed 58 bytes (116 Digits).
-* `<senderID>`: ID of the sender
-* `<receiverID>`: ID of the designated receiver
-* `<messageType>`: Type of message (request/reply)
-* `<method>`: Operation related to this message (print/status)
+In order to realize communication between NXTs and other devices, we defined specifications for the message format.
+## Conventions
+Each message consists of three chunks (params). Each chunk is 2 bytes, 4 hex digits, or an integer ranging -32767 to +32767.
 
-### Payload
-Contains data or error codes. The length of payload should not exceed 48 hex digits.
-* `<data>`
+1. Receiver
+2. Method
+3. Payload (optional)
 
-**A complete message is supposed to have the following format:**
+Receiver is the ID of designated device. Method is the code specifying the title of the message. Payload is the data.
 
-`<messageLength> <senderID> <receiverID> <messageType> <method> <data>`
+## NXT <-> NXT
+NXTs use `sendMessageWithParam` function to send messages and read from `messageParams` array. Each parameter is 2-byte and in form of integers.
 
-Example: `1F A2 A0 A0 B0 1F8721F` means the length of a message is 1F, senderID is A2 (printer), receiverID is A0 (plate), message type is A0(request), method is B0 (print) and data is 1F8721F (letter E)
+Detailed documentation of Bluetooth Functions [here](http://help.robotc.net/WebHelpArduino/scr/NXT_Functions_New/NXT_Functions_Bluetooth.htm).
 
-## Specification
-### The NXT-based machines
-* Plates (A0)
-* Bricks (A1)
-* Conveyor (A2)
-* Printer (A3)
-* Delivery (A4)
+## NXT <-> PC
+Explanation will be added later.
 
-### Message types
-* Request (A0)
-* Reply (A1)
+NXT's Bluetooth Protocol:
+https://github.com/CSCWLab2015/nxt/blob/master/router/Appendix_2-LEGO_MINDSTORMS_NXT_Direct_commands.pdf
 
-### Methods
-Methods are specific in different machines.
-* Plates
-  * `Status (B1)`: Inventory information
-  * `Load`: Load plate to the conveyor. 
-  * (`Payload`: Item numbers)  	
-* Bricks
-  * `Status (B1)`: Inventory information
-* Conveyor
-  * `Status (B1)`: Current status
-  * `Transport`: Movement of plates to another location. 
-  * (`Payload`: Item numbers, Destination)
-  * `Move`:  Take-over function for printer. `Payload`: Distance
-* Printer
-  * `Status (B1)`: Status of the printer
-  * `Print (B0)`: Print on a plate. 
-  * (`Payload`: Item numbers, Letter in the specific [representation system](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System).)
-  * `Progress`: Progress of the printing
-* Delivery
-  * `Status (B1)`: Inventory information
-
-
-![](https://cloud.githubusercontent.com/assets/12039450/12354096/edfc5890-bb93-11e5-8af6-9ccf03f24367.png)
-
-![](https://cloud.githubusercontent.com/assets/12039450/12354098/f1326054-bb93-11e5-8f51-b823f5c9f447.png)
+```
+Raw message e.g.: 15 0 128 9 0 11 1 2 3 4 5 6 7 8 9 10 11
+raw[0:2]: Bluetooth header: Length
+raw[2]: Requires reply 0x00 or not 0x80
+raw[3]: Message type. Code is 0x09 for text messages
+raw[4]: Mailbox number 0x00-0x09 / Error > 0x00 [Appendix_2 pg.12]
+```
