@@ -21,8 +21,7 @@ Detailed documentation of Bluetooth Functions [here](http://help.robotc.net/WebH
 Explanation will be added later.
 
 NXT's Bluetooth Protocol:
-https://github.com/CSCWLab2015/nxt/blob/master/router/Appendix_2-LEGO_MINDSTORMS_NXT_Direct_commands.pdf
-
+https://github.com/CSCWLab2015/nxt/blob/master/wiki/Appendix_2-LEGO_MINDSTORMS_NXT_Direct_commands.pdf
 ```
 Raw message e.g.: 15 0 128 9 0 11 1 2 3 4 5 6 7 8 9 10 11
 raw[0:2]: Bluetooth header: Length
