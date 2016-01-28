@@ -1,6 +1,5 @@
 ### Job Submission
 *Request*  
-
 url: `/job`  
 method: `POST`  
 content-type: `application/json`  
@@ -26,23 +25,40 @@ body:
 ```
 ![](https://cloud.githubusercontent.com/assets/12039450/12516357/58b059c2-c12d-11e5-8233-8ad077559ccb.png)
 
-### Status Request
+### Command
 *Request*  
-url: `/status/{itemid}`  
-method: `GET`  
+url: `/command/{command_name}`  
+method: `POST`  
 
-*Response*  
-status: `200 OK`  
+*Success Response*  
+status: `202 Accepted`  
+
+*Error Response*  
+status: `400 Bad Request`  
 content-type: `application/json`  
 body:
 ```json
 {
-    "method": 803,
-    "payload": 0,
-    "error": ""
+    "error": "error message"
 }
 ```
-![](https://cloud.githubusercontent.com/assets/12039450/12517278/3f9b8b78-c132-11e5-838a-bde93e6408f9.png)
+
+*Supported commands are:*
+* start
+* stop
+
+### Status Updates
+Status updated are submitted to WebServer's [configured](https://github.com/CSCWLab2015/nxt/blob/master/router/config.json) status endpoint with the following specification:  
+method: `POST`  
+content-type: `application/json`  
+body:
+```json
+{
+	"time": "timestamp_in_nanoseconds",
+	"method": "status_or_error_codes",
+	"payload": "optional_payload"
+}
+```
 
 Status and error codes used in `"method"` are listed [here](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes).  
 Key `"payload"` may be used to provide additional information about the status/error.
