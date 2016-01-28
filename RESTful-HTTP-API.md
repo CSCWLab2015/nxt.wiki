@@ -43,9 +43,7 @@ body:
 }
 ```
 
-*Supported commands are:*
-* start
-* stop
+*Supported commands are:* `start`, `stop`
 
 ### Status Updates
 Status updated are submitted to WebServer's [configured](https://github.com/CSCWLab2015/nxt/blob/master/router/config.json) status endpoint with the following specification:  
