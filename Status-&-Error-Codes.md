@@ -10,7 +10,7 @@ This document shows all notification messages that will be sent during productio
 * `821`: Moving to delivery warehouse
 * `830`: Loading
 * `831`: Unloading
-* `832`: Plate's Barcode
+* `832`: Plate's Barcode*
 
 *Accompanies by payload data.
 
@@ -18,7 +18,9 @@ This document shows all notification messages that will be sent during productio
 *Errors occurred throughout the production lifecycle.*
 * `901`: Bluetooth communication error
 * `902`: Job could not be started
-* `910`: Brick is not available in the ware house to be used in printing
+* `910`: Brick is not available in the ware house to be used in printing*
 * `911`: Brick is not picked up by the printer head from the bricks warehouse
-* `912`: Brick is not plugged to the plate (still in the head).
-* `913`: Brick is not plugged to the correct position on the plate.
+* `912`: Brick is not plugged to the plate (still in the head)*
+* `913`: Brick is not plugged to the correct position on the plate*
+
+*Errors that require human intervention.
