@@ -10,6 +10,7 @@ This document shows all notification messages that will be sent during productio
 * `821`: Moving to delivery warehouse
 * `830`: Loading
 * `831`: Unloading
+* `832`: Plate's Barcode
 
 *Accompanies by payload data.
 
