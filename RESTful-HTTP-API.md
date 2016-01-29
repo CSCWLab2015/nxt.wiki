@@ -59,5 +59,6 @@ body:
 }
 ```
 
+![](https://cloud.githubusercontent.com/assets/12039450/12672085/089b265a-c674-11e5-8ef5-9155693bc04f.png)
 Status and error codes used in `"method"` are listed [here](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes).  
 Key `"payload"` may be used to provide additional information about the status/error.
