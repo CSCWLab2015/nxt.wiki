@@ -44,6 +44,7 @@ body:
 ```
 
 *Supported commands are:* `start`, `stop`
+![](https://cloud.githubusercontent.com/assets/12039450/12671973/679904ca-c673-11e5-97c5-cea1da8cc194.png)
 
 ### Status Updates
 Status updated are submitted to WebServer's [configured](https://github.com/CSCWLab2015/nxt/blob/master/router/config.json) status endpoint with the following specification:  
