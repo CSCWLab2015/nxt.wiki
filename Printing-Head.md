@@ -15,8 +15,8 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 * Motor 3: up / down
 
 ## Sensors: needed to check errors and movements 
-* Sensor 1:
-* Sensor 2:
+* Sensor 1
+* Sensor 2
 
 ## Expected errors
 * Bricks are available in the ware house. Should be checked before Moto3 movement.
