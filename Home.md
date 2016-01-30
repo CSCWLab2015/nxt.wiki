@@ -15,5 +15,5 @@ Formal Documentations:
 * [Status & Error Codes](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes)
 * [Barcode Details](https://github.com/CSCWLab2015/nxt/wiki/Barcode)
 
-Final Documentation:
+Final Report:
 * [Final Documentation](https://github.com/CSCWLab2015/nxt/wiki/Final-Documentation)
