@@ -4,12 +4,9 @@
 * Prints the letter.
 
 ## Barcode recognition
-* [Barcode](https://github.com/CSCWLab2015/nxt/wiki/Barcode) details can be found here
+[Barcode](https://github.com/CSCWLab2015/nxt/wiki/Barcode) details can be found here
 
 [Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notificate about the status of the plate throughout the production lifecycle.
-
-## Corresponding letter for the barcode
-* Coming Soon
 
 ## Printing algorithm
 ### Motors
