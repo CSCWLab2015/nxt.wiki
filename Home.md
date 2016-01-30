@@ -7,7 +7,7 @@ System Components:
 * [Plates Warehouse](https://github.com/CSCWLab2015/nxt/wiki/Plates-Warehouse)
 * [Bricks Warehouse](https://github.com/CSCWLab2015/nxt/wiki/Bricks-Warehouse)
 * [Conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor)
-* [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
+* [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printer)
 
 Formal Documentations:
 * [RESTful HTTP API] (https://github.com/CSCWLab2015/nxt/wiki/RESTful-HTTP-API)
