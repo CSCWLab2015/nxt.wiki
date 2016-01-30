@@ -12,11 +12,14 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 ### Motors
 * Motor 1: the loading motor pushes up to provide one plate from plate-warehouse, then goes back to the starting point.
 * Motor 2: the forklift moves down to fix the plate on conveyor, then the forklift would go back to its initial position. 
-* Motor 3: another motor control the conveyor to move forward, sending the plate to printer then move backwards.
+* Motor 3: another motor controls the conveyor to move forward, sending the plate to printer then move backwards.
 
 ## Sensors: needed to check errors and movements 
-* Sensor 1
-* Sensor 2
+* Sensor 1: a touch sensor applies to make sure the motor 1 comes back to the right position precisely.
+* Sensor 2: a sonar sensor update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
+* Sensor 3: a touch sensor applies to make sure the motor 2 (forklift) comes back to the right position precisely.
+* Sensor 4: a color sensor scan the barcode on plate, if a mistake is detected, the server would immediately arrange another one from warehouse.
+* Sensor 5:  a touch sensor applies to make sure the motor 3 comes back to the right position precisely.
 
 ## Expected errors
 * Bricks are available in the ware house. Should be checked before Moto3 movement.
