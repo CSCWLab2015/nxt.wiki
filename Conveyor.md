@@ -22,33 +22,10 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 * Sensor 5:  a touch sensor applies to make sure the motor 3 comes back to the right position precisely.
 
 ## Expected errors
-* Bricks are available in the ware house. Should be checked before Moto3 movement.
-* Bricks are picked up from the warehouse. Should be checked after Moto3 movement.
-* Brick is located on the plate. Should be checked after Moto3 movement. 
-* Brick is in the write location. Should be checked at the end of SetBrick(i,j)
+* loading motor move back to its initial position. Should be checked by sensor 1.
+* Plates are available in plates warehouse. Should be checked by sensor 2.
+* forklift move back to its initial position. Should be checked by sensor 3.
+* plate is successfully fixed in conveyor. Should be checked by sensor 4.
+* conveyor moves backwards to its initial position. Should be checked by sensor 5.
 
 [Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production lifecycle.
-
-## Input array
-1= brick, 0= no brick
-```
-0 0 1 0 0
-0 1 0 1 0
-1 1 1 1 1
-1 0 0 0 1  	
-```
-
-## Methods
-* Boolean WriteLetter(input array)
-Iterates on the input array. When it finds 1 is calls the method SetBrick (i,j) 
-When there are no more once in the array, then the letter is printed.
-Progress indicator: After each brick is printed, the progress indicator should be updated.
-
-* Void SetBrick (i,j) 
-Moto1 (distance, power)
-Moto2 (distance, power)
-Moto3 (distance, power) 
-error 1, 2, 3.
-
-Challenge: set the moving distance to nipples count. 
-Marked in Green are the indicators that should be utilized by the AR team. 
