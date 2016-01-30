@@ -1,6 +1,6 @@
 ## Tasks
 * load plate from plates warehouse 
-* fix the plate on conveyor by forklift 
+* fix plate on conveyor by forklift 
 * move plate forward for printing
 
 ## Barcode recognition
