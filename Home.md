@@ -8,7 +8,6 @@ System Components:
 * Bricks Warehouse
 * Conveyor
 * [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
-* Delivery
 
 Formal Documentations:
 * [RESTful HTTP API] (https://github.com/CSCWLab2015/nxt/wiki/RESTful-HTTP-API)
