@@ -1,5 +1,5 @@
 ## Tasks
-* load one plate from plate-warehouse 
+* load plate from plates warehouse 
 * fix the plate on conveyor by forklift 
 * move plate forward for printing
 
