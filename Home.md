@@ -1,6 +1,6 @@
 **Welcome to the NXT wiki!**
 
-Iteration Reports: 
+Iteration Report: 
 * [Industry 4.0 Evolution Report](https://github.com/CSCWLab2015/nxt/wiki/Industry-4.0-Evolution-Report)
 
 System Components:
