@@ -4,7 +4,7 @@
 * Prints the letter.
 
 ## Barcode recognition
-[Barcode](https://github.com/CSCWLab2015/nxt/wiki/Barcode) details can be found here
+Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barcode).
 
 [Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notificate about the status of the plate throughout the production lifecycle.
 
