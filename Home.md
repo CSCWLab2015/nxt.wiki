@@ -4,7 +4,7 @@ Iteration Reports:
 * [Industry 4.0 Evolution Report](https://github.com/CSCWLab2015/nxt/wiki/Industry-4.0-Evolution-Report)
 
 System Components:
-* Plates Warehouse
+* [Plates Warehouse](https://github.com/CSCWLab2015/nxt/wiki/Plates-Warehouse)
 * [Bricks Warehouse](https://github.com/CSCWLab2015/nxt/wiki/Bricks-Warehouse)
 * [Conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor)
 * [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
