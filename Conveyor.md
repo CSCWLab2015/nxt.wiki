@@ -2,6 +2,7 @@
 * load plate from plates warehouse 
 * fix plate on conveyor by forklift 
 * move plate forward for printing
+* unload plate from conveyor
 
 ## Barcode recognition
 
