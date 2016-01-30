@@ -7,7 +7,7 @@ System Components:
 * Plates Warehouse
 * Bricks Warehouse
 * Conveyor
-* Printer (https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
+* [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printing-Head)
 * Delivery
 
 Formal Documentations:
