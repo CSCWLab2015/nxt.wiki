@@ -5,7 +5,6 @@ Iteration Reports:
 
 System Components:
 * [Plates Warehouse](https://github.com/CSCWLab2015/nxt/wiki/Plates-Warehouse)
-* [Bricks Warehouse](https://github.com/CSCWLab2015/nxt/wiki/Bricks-Warehouse)
 * [Conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor)
 * [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printer)
 
