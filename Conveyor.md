@@ -1,18 +1,18 @@
 ## Tasks
-* Recognise the barcode on the plate.
-* Check the DB to know the corresponding letter for the barcode.
-* Prints the letter.
+* load one plate from plate-warehouse 
+* fix the plate on conveyor by forklift 
+* move plate forward for printing
 
 ## Barcode recognition
-Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barcode).
 
-[Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notificate about the status of the plate throughout the production lifecycle.
+A unique barcode is provided for every plate in the production line. This tag identifies the work piece at each state, and ensures proper information forwarding. 
+Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barcode).
 
 ## Printing algorithm
 ### Motors
-* Motor 1: forwards / backwords
-* Motor 2: left / right
-* Motor 3: up / down
+* Motor 1: the loading motor pushes up to provide one plate from plate-warehouse, then goes back to the starting point.
+* Motor 2: the forklift moves down to fix the plate on conveyor, then the forklift would go back to its initial position. 
+* Motor 3: another motor control the conveyor to move forward, sending the plate to printer then move backwards.
 
 ## Sensors: needed to check errors and movements 
 * Sensor 1
