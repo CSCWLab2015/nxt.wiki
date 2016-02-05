@@ -14,7 +14,7 @@ Calibration is the main issue to the printing head. Every time it has to check i
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay 2.jpeg)
 
-Second calibration issue is in horizontal movement of printer head on the bridge of printer. A pressure sensor is added here to set the initial point for printer when it starts movement. It counts the rotation of wheel, gets the number of steps and calibrates to detect the initial position in the horizontal movement of printer.
+Second calibration issue is in horizontal movement of printer head. A pressure sensor is added here to set the initial point for printer when it starts movement. It counts the rotation of wheel, gets the number of steps and calibrates to detect the initial position in the horizontal movement of printer.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay%201.jpg)
 
