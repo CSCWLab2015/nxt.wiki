@@ -13,7 +13,6 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 * Motor 1: the loading motor pushes up to provide one plate from plate-warehouse, then goes back to the starting point.
 * Motor 2: the forklift moves down to fix the plate on conveyor, then the forklift would go back to its initial position. 
 
-
 ## Sensors: needed to check errors and movements 
 * Sensor 1: a touch sensor applies to make sure the motor 1 comes back to the right position precisely.
 * Sensor 2: a sonar sensor update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
@@ -27,3 +26,5 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 * plate is successfully fixed in conveyor. Should be checked by sensor 4.
 
 [Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production lifecycle.
+
+![](![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%20loader.jpg?raw=true))
