@@ -15,7 +15,11 @@ Bar-code details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Bar
 
 ## Sensors: needed to check errors and movements 
 * Sensor 1:  Two calibration pressure sensors which checks accuracy and correcting error for movement in Up/Down and Forward/backward . 
-Calibration was main issue for our printer head, Every time had to check if the head is having proper distance to pick up the brick and place on top of plate . So for this issue used a pressure sensor attached to printer head , which moves up and down and can calibrate the initial point and for each movement a error is added up . But with pressure sensor avoid this error accumulating and creating error while picking up brick or placing on top of plate. 
+
+Calibration was main issue for our printer head, Every time had to check if the head is having proper distance to pick up the brick and place on top of plate . So for this issue used a pressure sensor attached to printer head , which moves up and down and can calibrate the initial point and for each movement a error is added up . But with pressure sensor avoid this error accumulating and creating error while picking up brick or placing on top of plate. Below image shows the sensor .
+
+Second calibration issue was with horizontal movement of printer head on the bridge of printer . Here also the error was getting added up each time the test was performed for horizontal movement of printer , So again added pressure sensor to set the initial point for printer when it starts movement. Count the rotation of wheel get the number of steps it moved and calibrate the pressure sensor to detect the initial position of the horizontal movement of printer. Below image shows the sensor .
+
 * Sensor 2:  Two color sensors to check if brick is picked up and placed on plate . 
 
 ## Expected errors
