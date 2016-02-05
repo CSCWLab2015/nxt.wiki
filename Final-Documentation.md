@@ -4,7 +4,14 @@ In the production line, the work pieces contain information in the form of produ
 
 Once the goal has achieved, the server would instruct the forklift to move down to fix the plate on conveyor exactly, and then the sonar sensor would immediately update the rest of the system that the inventory had been successfully moved by measure the depth of plate warehouse. After that the forklift would go back to its initial position accurately, with the checking of another touch sensor too. 
 
-After fixing the plate on the [conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor), another motor would control the conveyor to move forward, while the plate will soon go through a color sensor for scanning. A unique barcode is provided for every plate in the production line. This tag identifies the work piece at each state, and ensures proper information forwarding. If the color sensor detects a mistake in the plate, the server would immediately arrange another one from warehouse. After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. 
+After fixing the plate on the [conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor), another motor would control the conveyor to move forward, while the plate will soon go through a color sensor for scanning. A unique barcode is provided for every plate in the production line. This tag identifies the work piece at each state, and ensures proper information forwarding. If the color sensor detects a mistake in the plate, the server would immediately arrange another one from warehouse. 
+
+After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. 
+
+
+
+
+
 
 
 
@@ -35,4 +42,3 @@ Two color sensors attached to printer head and ware house to check for error occ
 
 
 From the moment that the letter is permanently written onto the plate, the work piece knows what it is. As the conveyor moves forward, another motor controls the conveyor to push up to unload plate to [delivery warehouse](https://github.com/CSCWLab2015/nxt/wiki/Warehouse). So the whole Industry 4.0 production line ends here.
-
