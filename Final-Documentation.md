@@ -1,6 +1,6 @@
 ## Printer and Brick warehouse assembly
 
-The assembly for printer and warehouse ha several sensors namely color and pressure sensors to check for error and to calibrate the printer head properly every time it starts printing. The structure stable by adding additional bricks to structure. Below picture shows the overall assembly of printer .
+The assembly for printer and warehouse has several sensors namely color and pressure sensors to check for error and to calibrate the printer head properly every time it starts printing. The structure stable by adding additional bricks to structure. Below picture shows the overall assembly of printer .
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/Printer_final_1.1.jpeg)
 
