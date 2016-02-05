@@ -1,12 +1,12 @@
 ## Tasks
-* Recognise the barcode on the plate.
-* Check the DB to know the corresponding letter for the barcode.
+* Recognize the bar-code on the plate.
+* Check the DB to know the corresponding letter for the bar-code.
 * Prints the letter.
 
-## Barcode recognition
-Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barcode).
+## Bar-code recognition
+Bar-code details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barcode).
 
-[Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notificate about the status of the plate throughout the production lifecycle.
+[Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notification about the status of the plate throughout the production life-cycle.
 
 ## Printing algorithm
 ### Motors
@@ -23,7 +23,7 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 * Brick is located on the plate. Should be checked after Moto3 movement. 
 * Brick is in the write location. Should be checked at the end of SetBrick(i,j)
 
-[Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production lifecycle.
+[Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production life-cycle.
 
 ## Input array
 1= brick, 0= no brick
