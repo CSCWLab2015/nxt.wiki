@@ -10,3 +10,5 @@ After approaching the printer correctly, the plate would request to be processed
 by which the color [sensor](https://github.com/CSCWLab2015/NXT/wiki/Printer#sensors-needed-to-check-errors-and-movements) checks it and confirms that its successfully picked up by printer head. 
 
 Next the printer head drove by the motors would print the letter on the plate, with two calibration pressure sensors checking accuracy and correcting error for movement in Up/Down and Forward/backward direction. The color sensor attached to printer head would check everytime if the brick is printed rightly. If not the server would receive the error information and order the task again. From the moment that the letter is permanently written onto the plate, the work piece knows what it is. As the conveyor moves forward, another motor controls the conveyor to push up to unload plate to [delivery warehouse](https://github.com/CSCWLab2015/nxt/wiki/Warehouse). So the whole Industry 4.0 production line ends here.
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/final%20image.jpg?raw=true)
