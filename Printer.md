@@ -8,7 +8,6 @@ Bar-code details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Bar
 
 [Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notification about the status of the plate throughout the production life-cycle.
 
-## Printing algorithm
 ### Motors
 * Motor 1: forwards / backwards 
 * Motor 2: up / down
@@ -31,9 +30,9 @@ Two color sensors attached to printer head and ware house to check for error occ
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/ColorSensor.jpeg)
 
 ## Expected errors
-* Bricks are available in the ware house. Should be checked before Moto3 movement.
-* Bricks are picked up from the warehouse. Should be checked after Moto3 movement.
-* Brick is located on the plate. Should be checked after Moto3 movement. 
+* Bricks are available in the ware house. 
+* Bricks are picked up from the warehouse. 
+* Brick is located on the plate. 
 * Brick is in the write location. Should be checked at the end of SetBrick(i,j)
 
 [Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production life-cycle.
@@ -55,8 +54,7 @@ Progress indicator: After each brick is printed, the progress indicator should b
 
 * Void SetBrick (i,j) 
 Moto1 (distance, power)
-Moto2 (distance, power)
-Moto3 (distance, power) 
+Moto2 (distance, power) 
 error 1, 2, 3.
 
 Challenge: set the moving distance to nipples count. 
