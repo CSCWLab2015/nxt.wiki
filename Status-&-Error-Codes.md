@@ -22,6 +22,6 @@ This document shows all notification messages that will be sent during productio
 * `911`: Brick is not picked up by the printer head from the bricks warehouse
 * `912`: Brick is not plugged to the plate (still in the head)*
 * `913`: Brick is not plugged to the correct position on the plate*
-* `930`: No plates in the warehouse
+* `930`: No plates in the warehouse*
 
 *Errors that require human intervention.
