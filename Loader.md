@@ -27,4 +27,4 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 
 [Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production lifecycle.
 
-![](![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%20loader.jpg?raw=true))
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%20loader.jpg?raw=true)
