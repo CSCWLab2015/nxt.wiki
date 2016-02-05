@@ -12,10 +12,12 @@
 * Sensor 1: a touch sensor applies to make sure the motor 1 comes back to the right position precisely.
 * Sensor 2: a sonar sensor update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
 * Sensor 3: a touch sensor applies to make sure the motor 2 (forklift) comes back to the right position precisely.
+* Sensor 4: a color sensor scan the barcode on plate, if a mistake is detected, the server would immediately arrange another one from warehouse.
 
 ## Expected errors
 * loading motor move back to its initial position. Should be checked by sensor 1.
 * Plates are available in plates warehouse. Should be checked by sensor 2.
 * forklift move back to its initial position. Should be checked by sensor 3.
+* plate is successfully fixed in conveyor. Should be checked by sensor 4.
 
 [Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production lifecycle.
