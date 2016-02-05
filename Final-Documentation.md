@@ -9,21 +9,11 @@ After fixing the plate on the [conveyor](https://github.com/CSCWLab2015/nxt/wiki
 After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. 
 
 
-
-
-
-
-
+When brick is available in the brick warehouse, the printer head picks up one brick and the color sensor checks it and confirms that its successfully picked up by printer head. Next printer head prints the letter on the plate and the color sensor attached to printer head checks again if the brick is printed. If not the operation of printing takes place again and sensor checks when printed properly the operation is completed.
 
 
 
 The assembly for printer and warehouse has several sensors namely color and pressure sensors to check for error and to calibrate the printer head properly every time it starts printing. The structure stable by adding additional bricks to structure. 
-
-
-Sensors : [Sensors](https://github.com/CSCWLab2015/NXT/wiki/Printer#sensors-needed-to-check-errors-and-movements)
-
-
-Two color sensors attached to printer head and ware house to check for error occurring during print operation. When brick is available the printer head picks up brick and color sensor checks the red brick and confirms that its available and picked up by printer head , Next printer head prints the brick on the plate and the color sensor attached to printer head checks if the brick is printed . If not printed the operation of printing takes place again and sensor checks when printed properly the operation is completed.
 
 
 
