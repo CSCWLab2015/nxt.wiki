@@ -22,7 +22,7 @@ Two color sensors attached to printer head and ware house to check for error occ
 
 
 
-## Conveyor and Plate warehouse assembly
+## Loader, Conveyor, Plate warehouse and Delivery warehouse assembly
 
 Our vision of the Industry 4.0 revolution is for “cyber-physical” production line where sensor-laden “smart nxt” tell machines how they should be processed. Smart, embedded nxts can then start working seamlessly together by the server. This process will be capable of self-governance across a decentralized, modular system. Rigid, centralized factory control systems will ultimately give way to decentralized intelligence as nxt-to-nxt communication hits the floor.
 
