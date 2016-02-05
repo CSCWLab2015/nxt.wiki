@@ -10,9 +10,8 @@ Barcode details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barc
 
 ## Printing algorithm
 ### Motors
-* Motor 1: forwards / backwords
-* Motor 2: left / right
-* Motor 3: up / down
+* Motor 1: forwards / backwards 
+* Motor 2: up / down
 
 ## Sensors: needed to check errors and movements 
 * Sensor 1
