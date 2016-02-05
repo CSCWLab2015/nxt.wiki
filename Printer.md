@@ -22,7 +22,7 @@ Calibration was main issue for our printer head, Every time had to check if the 
 
 Second calibration issue was with horizontal movement of printer head on the bridge of printer . Here also the error was getting added up each time the test was performed for horizontal movement of printer , So again added pressure sensor to set the initial point for printer when it starts movement. Count the rotation of wheel get the number of steps it moved and calibrate the pressure sensor to detect the initial position of the horizontal movement of printer. Below image shows the sensor .
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay 1.jpeg)
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay%201.jpg)
 
 * Sensor 2:  Two color sensors to check if brick is picked up and placed on plate . 
 
