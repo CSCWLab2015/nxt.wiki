@@ -26,6 +26,10 @@ Second calibration issue was with horizontal movement of printer head on the bri
 
 * Sensor 2:  Two color sensors to check if brick is picked up and placed on plate . 
 
+Two color sensors attached to printer head and ware house to check for error occurring during print operation. When brick is available the printer head picks up brick and color sensor checks the red brick and confirms that its available and picked up by printer head , Next printer head prints the brick on the plate and the color sensor attached to printer head checks if the brick is printed . If not printed the operation of printing takes place again and sensor checks when printed properly the operation is completed.
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/ColorSensor.jpeg)
+
 ## Expected errors
 * Bricks are available in the ware house. Should be checked before Moto3 movement.
 * Bricks are picked up from the warehouse. Should be checked after Moto3 movement.
