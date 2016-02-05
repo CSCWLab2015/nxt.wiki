@@ -14,8 +14,8 @@ Bar-code details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Bar
 * Motor 2: up / down
 
 ## Sensors: needed to check errors and movements 
-* Sensor 1
-* Sensor 2
+* Sensor 1:  Two calibration pressure sensors which helps in accuracy and correcting error for movement in Up/Down and Forward/backward . 
+* Sensor 2:  Two color sensors which help to check if brick is picked up and placed on plate . 
 
 ## Expected errors
 * Bricks are available in the ware house. Should be checked before Moto3 movement.
