@@ -1,5 +1,5 @@
 ## Plates Warehouse
-one loading motor pushes up to provide one plate from plate-warehouse then goes back to the starting point and a sonar sensor will update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
+The plates warehouse is used to store the unused plates, with unique barcode on everyone. one loading motor pushes up to provide one plate from plate-warehouse then goes back to the starting point and a sonar sensor will update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
 
 ## Bricks Warehouse
 
@@ -8,4 +8,4 @@ Brick ware house which stores bricks and it uses gravity to push down bricks one
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/BrickWH_final_1.1.jpeg)
 
 ## Delivery Warehouse
-a motor controls on the conveyor is used to unload plate to delivery warehouse.
+a motor controls on the conveyor is used to unload the used plate to delivery warehouse.
