@@ -1,3 +1,16 @@
+Our vision of the Industry 4.0 revolution is for “cyber-physical” production line where sensor-laden “smart nxt” tell machines how they should be processed. Smart, embedded nxts can then start working seamlessly together by the server. This process will be capable of self-governance across a decentralized, modular system. Rigid, centralized factory control systems will ultimately give way to decentralized intelligence as nxt-to-nxt communication hits the floor.
+
+In the production line, the work pieces contain information in the form of production parameters, and the parts know what they are and can communicate with the facility through server. Seamless integration of these systems eliminates the need for line controllers. Firstly the [loading ](https://github.com/CSCWLab2015/nxt/wiki/Loader) motor pushes up to provide one plate from [plate warehouse](https://github.com/CSCWLab2015/nxt/wiki/Warehouse) as instructed by the server. The motor then goes back to the starting point, where a touch sensor applies here to make sure the motor comes back to the right position precisely.
+
+Once the goal has achieved, the server would instruct the forklift to move down to fix the plate on conveyor exactly, and then the sonar sensor would immediately update the rest of the system that the inventory had been successfully moved by measure the depth of plate warehouse. After that the forklift would go back to its initial position accurately, with the checking of another touch sensor too. 
+
+After fixing the plate on the [conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor), another motor would control the conveyor to move forward, while the plate will soon go through a color sensor for scanning. A unique barcode is provided for every plate in the production line. This tag identifies the work piece at each state, and ensures proper information forwarding. If the color sensor detects a mistake in the plate, the server would immediately arrange another one from warehouse. 
+
+After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. 
+
+
+
+
 
 
 The assembly for printer and warehouse has several sensors namely color and pressure sensors to check for error and to calibrate the printer head properly every time it starts printing. The structure stable by adding additional bricks to structure. Below picture shows the overall assembly of printer .
@@ -15,14 +28,14 @@ Two color sensors attached to printer head and ware house to check for error occ
 
 
 
-Our vision of the Industry 4.0 revolution is for “cyber-physical” production line where sensor-laden “smart nxt” tell machines how they should be processed. Smart, embedded nxts can then start working seamlessly together by the server. This process will be capable of self-governance across a decentralized, modular system. Rigid, centralized factory control systems will ultimately give way to decentralized intelligence as nxt-to-nxt communication hits the floor.
 
-In the production line, the work pieces contain information in the form of production parameters, and the parts know what they are and can communicate with the facility through server. Seamless integration of these systems eliminates the need for line controllers. Firstly the [loading ](https://github.com/CSCWLab2015/nxt/wiki/Loader) motor pushes up to provide one plate from [plate warehouse](https://github.com/CSCWLab2015/nxt/wiki/Warehouse) as instructed by the server. The motor then goes back to the starting point, where a touch sensor applies here to make sure the motor comes back to the right position precisely.
 
-Once the goal has achieved, the server would instruct the forklift to move down to fix the plate on conveyor exactly, and then the sonar sensor would immediately update the rest of the system that the inventory had been successfully moved by measure the depth of plate warehouse. After that the forklift would go back to its initial position accurately, with the checking of another touch sensor too. 
 
-After fixing the plate on the [conveyor](https://github.com/CSCWLab2015/nxt/wiki/Conveyor), another motor would control the conveyor to move forward, while the plate will soon go through a color sensor for scanning. A unique barcode is provided for every plate in the production line. This tag identifies the work piece at each state, and ensures proper information forwarding. If the color sensor detects a mistake in the plate, the server would immediately arrange another one from warehouse. 
 
-After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. From the moment that the letter is permanently written onto the plate, the work piece knows what it is. As the conveyor moves forward, another motor controls the conveyor to push up to unload plate to [delivery warehouse](https://github.com/CSCWLab2015/nxt/wiki/Warehouse). So the whole Industry 4.0 production line ends here.
 
-Images coming soon...
+
+
+
+
+From the moment that the letter is permanently written onto the plate, the work piece knows what it is. As the conveyor moves forward, another motor controls the conveyor to push up to unload plate to [delivery warehouse](https://github.com/CSCWLab2015/nxt/wiki/Warehouse). So the whole Industry 4.0 production line ends here.
+
