@@ -13,3 +13,5 @@
 * conveyor moves backwards to its initial position. Should be checked by sensor 1.
 
 [Errors code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) occurred throughout the production lifecycle.
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%20conveyor.jpg?raw=true)
