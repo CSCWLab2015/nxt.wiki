@@ -10,9 +10,9 @@ Second calibration issue was with horizontal movement of printer head on the bri
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/Printer_final_1.3.jpeg)
 
-Next brick ware house which stores bricks and it uses gravity to push down bricks one by one to the loading area where printer head picks up the bricks one by one. This gravity based system is reliable and can be extended to store more bricks to print more than two plates. Below image shows the warehouse.
+Next Brick warehouse: 
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/BrickWH_final_1.1.jpeg)
+![](https://github.com/CSCWLab2015/nxt/wiki/Warehouse#bricks-warehouse)
 
 Two color sensors attached to printer head and ware house to check for error occurring during print operation. When brick is available the printer head picks up brick and color sensor checks the red brick and confirms that its available and picked up by printer head , Next printer head prints the brick on the plate and the color sensor attached to printer head checks if the brick is printed . If not printed the operation of printing takes place again and sensor checks when printed properly the operation is completed.
 
