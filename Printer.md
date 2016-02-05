@@ -10,7 +10,7 @@
 ## Sensors: needed to check errors and movements 
 * Sensor 1:  Two calibration pressure sensors which check accuracy and correct error for movement in Up/Down and Forward/backward direction. 
 
-Calibration is the main issue to the printing head. Every time it has to check if the head has proper distance to pick up the brick and place on top of plate. A pressure sensor is used here, which moves up and down and can calibrate the initial point. 
+Calibration is the main issue to the printing head. Every time it has to check if the head has proper distance to pick up the brick and place on plate. A pressure sensor is used here, which moves up and down and can calibrate the initial point. 
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay 2.jpeg)
 
