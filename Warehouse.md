@@ -1,5 +1,5 @@
 ## Plates Warehouse
-The plates warehouse is used to store the unused plates, with unique barcode on everyone. one loading motor pushes up to provide one plate from plate-warehouse then goes back to the starting point and a sonar sensor will update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
+The plates warehouse is used to store the unused plates, with a unique barcode on everyone. one loading motor pushes up to provide one plate from plate-warehouse then goes back to the starting point and a sonar sensor will update the system that the inventory had been successfully moved by measure the depth of plate warehouse.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%20plate%20warehouse.jpg?raw=true)
 
