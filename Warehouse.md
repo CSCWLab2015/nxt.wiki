@@ -10,6 +10,6 @@ Brick warehouse stores bricks and uses gravity to push down bricks one by one to
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/BrickWH_final_1.1.jpeg)
 
 ## Delivery Warehouse
-a motor controls on the conveyor is used to unload the used plate to delivery warehouse.
+a motor controls the conveyor to unload the used plate to delivery warehouse.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%20delivery%20warehouse.jpg?raw=true)
