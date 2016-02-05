@@ -3,12 +3,7 @@
 * Check the DB to know the corresponding letter for the bar-code.
 * Prints the letter.
 
-## Bar-code recognition
-Bar-code details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Barcode).
-
-[Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notification about the status of the plate throughout the production life-cycle.
-
-### Motors
+## Motors
 * Motor 1: forwards / backwards movement on the bridge .
 * Motor 2: up / down of printer head to pick up and place bricks.
 
