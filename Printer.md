@@ -59,3 +59,7 @@ error 1, 2, 3.
 
 Challenge: set the moving distance to nipples count. 
 Marked in Green are the indicators that should be utilized by the AR team. 
+
+##Printer 
+
+![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay%203.jpeg)
