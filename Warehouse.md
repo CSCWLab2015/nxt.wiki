@@ -5,7 +5,7 @@ The plates warehouse is used to store the unused plates, with a unique barcode o
 
 ## Bricks Warehouse
 
-Brick warehouse which stores bricks and it uses gravity to push down bricks one by one to the loading area where printer head picks up the bricks one by one. This gravity based system is reliable and can be extended to store more bricks to print more than two plates. Below image shows the warehouse.
+Brick warehouse stores bricks and uses gravity to push down bricks one by one to the loading area where printer head can pick up the bricks one by one. This gravity based system is reliable and can be extended to store more bricks to print more than two plates.
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/BrickWH_final_1.1.jpeg)
 
