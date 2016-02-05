@@ -18,7 +18,7 @@ Second calibration issue is in horizontal movement of printer head. A pressure s
 
 ![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/vinay%201.jpg)
 
-* Sensor 2:  Two color sensors to check if brick is picked up and placed on plate . 
+* Sensor 2:  Two color sensors to check if brick is picked up and placed on plate rightly. 
 
 Two color sensors attached to printer head and warehouse check for error occurring during print operation. When brick is available, the printer head picks up brick and color sensor checks and confirms its availability. Next the printer head prints the brick on the plate and the color sensor attached to printer head checks if the brick is printed rightly.
 
