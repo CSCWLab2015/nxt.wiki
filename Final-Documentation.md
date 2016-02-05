@@ -32,6 +32,6 @@ Once the goal has achieved, the server would instruct the forklift to move down 
 
 After fixing the plate on the conveyor, another motor would control the conveyor to move forward, while the plate will soon go through a color sensor for scanning. A unique barcode is provided for every plate in the production line. This tag identifies the work piece at each state, and ensures proper information forwarding. If the color sensor detects a mistake in the plate, the server would immediately arrange another one from warehouse. 
 
-After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. From the moment that the letter is permanently written onto the plate, the work piece knows what it is. 
+After approaching the printer correctly, the plate would request to be processed with the appropriate method by server, and the conveyor will push backwards with another touch sensor assuring it in the right start position. From the moment that the letter is permanently written onto the plate, the work piece knows what it is. As the conveyor moves forward, another motor controls the conveyor to push up to unload plate to delivery warehouse. So the whole Industry 4.0 production line ends here.
 
 Images coming soon...
