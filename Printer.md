@@ -9,8 +9,8 @@ Bar-code details can be found [here](https://github.com/CSCWLab2015/nxt/wiki/Bar
 [Status Code](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes) notification about the status of the plate throughout the production life-cycle.
 
 ### Motors
-* Motor 1: forwards / backwards 
-* Motor 2: up / down
+* Motor 1: forwards / backwards movement on the bridge .
+* Motor 2: up / down of printer head to pick up and place bricks.
 
 ## Sensors: needed to check errors and movements 
 * Sensor 1:  Two calibration pressure sensors which checks accuracy and correcting error for movement in Up/Down and Forward/backward . 
