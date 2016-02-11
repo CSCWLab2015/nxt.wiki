@@ -11,8 +11,9 @@ System Design:
  * [Printer](https://github.com/CSCWLab2015/NXT/wiki/Printer)
 
 Formal Documentations:
-* [RESTful HTTP API] (https://github.com/CSCWLab2015/nxt/wiki/RESTful-HTTP-API)
-* [Bluetooth API](https://github.com/CSCWLab2015/NXT/wiki/Bluetooth-API)
+* [Router] (https://github.com/CSCWLab2015/nxt/tree/master/router)
+ * [RESTful HTTP API] (https://github.com/CSCWLab2015/nxt/wiki/RESTful-HTTP-API)
+ * [Bluetooth API](https://github.com/CSCWLab2015/NXT/wiki/Bluetooth-API)
+ * [Status & Error Codes](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes)
 * [Letter Representation System](https://github.com/CSCWLab2015/NXT/wiki/Letter-Representation-System)
-* [Status & Error Codes](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes)
-* [Barcode Details](https://github.com/CSCWLab2015/nxt/wiki/Barcode)
+* [Barcode](https://github.com/CSCWLab2015/nxt/wiki/Barcode)
