@@ -23,7 +23,6 @@ body:
     "error": "error message"
 }
 ```
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan%201.png?raw=true)
 
 ### Command
 *Request*  
@@ -44,7 +43,6 @@ body:
 ```
 
 *Supported commands are:* `start`, `stop`
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan2.png?raw=true)
 
 ### Status Updates
 Status updated are submitted to WebServer's [configured](https://github.com/CSCWLab2015/nxt/blob/master/router/config.json) status endpoint with the following specification:  
@@ -59,6 +57,5 @@ body:
 }
 ```
 
-![](https://github.com/CSCWLab2015/nxt/blob/master/wiki/images/jiayan3.png?raw=true)
 Status and error codes used in `"method"` are listed [here](https://github.com/CSCWLab2015/nxt/wiki/Status-&-Error-Codes).  
 Key `"payload"` may be used to provide additional information about the status/error.
